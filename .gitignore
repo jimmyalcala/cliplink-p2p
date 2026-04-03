@@ -1,0 +1,24 @@
+# Binaries
+cliplink
+cliplink.exe
+*.exe
+*.dll
+*.so
+*.dylib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Misc
+*.log
+dist/

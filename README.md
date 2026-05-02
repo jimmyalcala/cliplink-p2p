@@ -20,20 +20,20 @@ ClipLink syncs your clipboard between macOS and Windows over your local network.
 ### macOS (Apple Silicon)
 
 ```bash
-sudo curl -fsSL https://github.com/medanosoft/cliplink/releases/latest/download/cliplink-macos-arm64 -o /usr/local/bin/cliplink && sudo chmod +x /usr/local/bin/cliplink
+sudo curl -fsSL https://github.com/jimmyalcala/cliplink-p2p/releases/latest/download/cliplink-macos-arm64 -o /usr/local/bin/cliplink && sudo chmod +x /usr/local/bin/cliplink
 ```
 
 ### macOS (Intel)
 
 ```bash
-sudo curl -fsSL https://github.com/medanosoft/cliplink/releases/latest/download/cliplink-macos-amd64 -o /usr/local/bin/cliplink && sudo chmod +x /usr/local/bin/cliplink
+sudo curl -fsSL https://github.com/jimmyalcala/cliplink-p2p/releases/latest/download/cliplink-macos-amd64 -o /usr/local/bin/cliplink && sudo chmod +x /usr/local/bin/cliplink
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
 New-Item -ItemType Directory -Force -Path "$env:LOCALAPPDATA\ClipLink" | Out-Null
-Invoke-WebRequest -Uri "https://github.com/medanosoft/cliplink/releases/latest/download/cliplink-windows-amd64.exe" -OutFile "$env:LOCALAPPDATA\ClipLink\cliplink.exe"
+Invoke-WebRequest -Uri "https://github.com/jimmyalcala/cliplink-p2p/releases/latest/download/cliplink-windows-amd64.exe" -OutFile "$env:LOCALAPPDATA\ClipLink\cliplink.exe"
 $p = [Environment]::GetEnvironmentVariable("Path","User"); if ($p -notlike "*ClipLink*") { [Environment]::SetEnvironmentVariable("Path","$p;$env:LOCALAPPDATA\ClipLink","User") }
 ```
 
@@ -42,8 +42,8 @@ Open a new terminal after installing.
 ### Build from source
 
 ```bash
-git clone https://github.com/medanosoft/cliplink.git
-cd cliplink
+git clone https://github.com/jimmyalcala/cliplink-p2p.git
+cd cliplink-p2p
 go build -o cliplink ./cmd/cliplink-agent
 ```
 
